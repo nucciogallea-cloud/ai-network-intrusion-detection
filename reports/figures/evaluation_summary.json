@@ -1,0 +1,19 @@
+{
+  "note": "Test metrics describe fixed saved models; no threshold was selected on test.",
+  "mlp_inference_device": "cuda",
+  "mlp_selected_threshold_from_training_checkpoint": 0.45,
+  "test_roc_auc": {
+    "Random Forest": 0.981075336675244,
+    "MLP PyTorch": 0.9768247216929274
+  },
+  "test_average_precision": {
+    "Random Forest": 0.984533877412252,
+    "MLP PyTorch": 0.9830143649642292
+  },
+  "figures": [
+    "roc_test.png",
+    "precision_recall_test.png",
+    "mlp_threshold_validation.png",
+    "confusion_matrices_test.png"
+  ]
+}
