@@ -1,0 +1,31 @@
+{
+  "dataset_split": "Original training CSV, stratified 20% validation split",
+  "random_state": 42,
+  "validation_rows": 35069,
+  "inference_device": "cuda",
+  "selection_rule": "minimize validation FPR subject to attack recall >= min_recall",
+  "minimum_recall": 0.95,
+  "original_threshold_validation": {
+    "threshold": 0.45,
+    "recall_attacks": 0.9814403619757844,
+    "false_positive_rate": 0.12491071428571429,
+    "precision_attacks": 0.9436455186304129,
+    "f1_attacks": 0.9621719308333676,
+    "true_positives": 23426,
+    "false_positives": 1399,
+    "false_negatives": 443,
+    "true_negatives": 9801
+  },
+  "new_threshold_validation": {
+    "threshold": 0.595,
+    "recall_attacks": 0.9508986551594117,
+    "false_positive_rate": 0.07116071428571429,
+    "precision_attacks": 0.9660764450498,
+    "f1_attacks": 0.9584274644764901,
+    "true_positives": 22697,
+    "false_positives": 797,
+    "false_negatives": 1172,
+    "true_negatives": 10403
+  },
+  "warning": "Validation-only comparison. The original test set has already been evaluated, so subsequent test comparisons are exploratory, not a fresh unbiased final evaluation."
+}
