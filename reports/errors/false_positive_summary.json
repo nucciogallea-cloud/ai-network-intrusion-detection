@@ -1,0 +1,86 @@
+{
+  "warning": "Exploratory diagnostic on an ALREADY INSPECTED test set. Do not select features, thresholds or hyperparameters here and report re-tested performance as independent.",
+  "device": "cuda",
+  "threshold_from_original_checkpoint": 0.45,
+  "test_rows": 82332,
+  "normal_test_rows": 37000,
+  "true_negatives": 25010,
+  "false_positives": 11990,
+  "true_positives": 44725,
+  "false_negatives": 607,
+  "false_positive_rate": 0.3240540540540541,
+  "top_numeric_fp_vs_tn": [
+    {
+      "feature": "sttl",
+      "standardized_mean_difference": 1.9567685360463274
+    },
+    {
+      "feature": "dttl",
+      "standardized_mean_difference": 1.3101917642852527
+    },
+    {
+      "feature": "dmean",
+      "standardized_mean_difference": -0.7954553385910956
+    },
+    {
+      "feature": "dload",
+      "standardized_mean_difference": -0.716313309363048
+    },
+    {
+      "feature": "ackdat",
+      "standardized_mean_difference": 0.5950018915436289
+    },
+    {
+      "feature": "ct_srv_dst",
+      "standardized_mean_difference": -0.5647603385497512
+    },
+    {
+      "feature": "tcprtt",
+      "standardized_mean_difference": 0.5519246043007006
+    },
+    {
+      "feature": "ct_srv_src",
+      "standardized_mean_difference": -0.48245930221317745
+    },
+    {
+      "feature": "synack",
+      "standardized_mean_difference": 0.434108253975666
+    },
+    {
+      "feature": "ct_dst_ltm",
+      "standardized_mean_difference": -0.43074935913435747
+    }
+  ],
+  "categorical_fp_vs_tn": [
+    {
+      "feature": "state",
+      "tvd_fp_vs_tn": 0.3308720548477857,
+      "fp_top_category": "FIN",
+      "fp_top_category_pct": 77.36447039199332,
+      "tn_top_category": "FIN",
+      "tn_top_category_pct": 59.560175929628144
+    },
+    {
+      "feature": "service",
+      "tvd_fp_vs_tn": 0.19375562535619614,
+      "fp_top_category": "-",
+      "fp_top_category_pct": 81.38448707256046,
+      "tn_top_category": "-",
+      "tn_top_category_pct": 70.43982407037184
+    },
+    {
+      "feature": "proto",
+      "tvd_fp_vs_tn": 0.041689579380924914,
+      "fp_top_category": "tcp",
+      "fp_top_category_pct": 77.42285237698083,
+      "tn_top_category": "tcp",
+      "tn_top_category_pct": 74.23030787684925
+    }
+  ],
+  "files": [
+    "numeric_fp_vs_tn.csv",
+    "categorical_fp_vs_tn.csv",
+    "feature_comparison.png",
+    "false_positive_summary.json"
+  ]
+}
