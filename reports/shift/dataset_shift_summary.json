@@ -1,0 +1,19 @@
+{
+  "note": "Descriptive benchmark audit only. PSI/TVD measure distribution differences, not their cause; values are not directly comparable across measures.",
+  "train": {
+    "rows": 175341,
+    "normal_pct": 31.938,
+    "attack_pct": 68.062
+  },
+  "test": {
+    "rows": 82332,
+    "normal_pct": 44.94,
+    "attack_pct": 55.06
+  },
+  "features_compared": 42,
+  "files": [
+    "feature_shift.csv",
+    "normal_traffic_shift.csv",
+    "dataset_shift_summary.json"
+  ]
+}
