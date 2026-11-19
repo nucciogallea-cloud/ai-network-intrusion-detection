@@ -4,6 +4,8 @@
 
 **Author:** [Nunzio Gallea](https://github.com/nucciogallea-cloud) · **Status:** Research prototype · **Dataset:** [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset)
 
+[![Python CI](https://github.com/nucciogallea-cloud/ai-network-intrusion-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/nucciogallea-cloud/ai-network-intrusion-detection/actions/workflows/ci.yml)
+
 ## Overview
 
 This project compares a **Random Forest** baseline with a **PyTorch multilayer perceptron (MLP)** for classifying network flow records as **normal** or **attack**. It goes beyond headline accuracy to investigate false alarms, decision thresholds, and potential differences between training and test distributions.
