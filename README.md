@@ -153,3 +153,36 @@ ai-network-intrusion-detection/
 **Nunzio Gallea** — MSc student in Artificial Intelligence and Cybersecurity Engineering.
 
 GitHub: [@nucciogallea-cloud](https://github.com/nucciogallea-cloud)
+
+## Interactive Demo
+
+A Streamlit application is available for offline network-flow classification.
+
+### Run the demo
+
+First, install the project dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Generate the Random Forest model using the unified comparison experiment:
+
+```bash
+python -m src.compare_models \
+  --train data/raw/UNSW_NB15_training-set.csv \
+  --epochs 20 \
+  --min-recall 0.95
+```
+
+Then launch the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+Open http://localhost:8501 and upload a CSV containing UNSW-NB15-compatible network-flow features.
+
+The application displays predicted labels, attack scores, and a downloadable prediction report.
+
+**Limitations:** This is an offline research prototype. It does not inspect live network traffic or raw PCAP files. Attack scores are not calibrated real-world attack probabilities. The trained model is not included in the repository and must be generated locally.
